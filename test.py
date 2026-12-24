@@ -1,1 +1,1 @@
-print("Hello planet earth")
+print("Hello second test")
